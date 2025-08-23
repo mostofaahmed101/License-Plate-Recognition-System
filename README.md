@@ -24,7 +24,7 @@ This system detects vehicle license plates from live camera feed, recognizes num
 
 ## 📂 Project Structure
 ```
-├── dd44a497-f45a-484b-b5f3-484bebccf49b.py   # Main application file
+├── main.py   # Main application file
 ├── vehicle_database.xlsx                     # Vehicle database (must be created by user)
 ├── settings.json                             # Theme settings (auto generated)
 └── README.md                                 # Project documentation
